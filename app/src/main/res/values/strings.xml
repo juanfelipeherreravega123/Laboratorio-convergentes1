@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Catálogo de Productos</string>
+    <string-array name="categories_options">
+        <item>Electrónicos</item>
+        <item>Ropa</item>
+        <item>Hogar</item>
+    </string-array>
+</resources>
